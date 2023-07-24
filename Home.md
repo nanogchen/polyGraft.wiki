@@ -1,4 +1,8 @@
-Here is the home page!
+This is the documentation page of the polyGraft program.
+
+Content:
+- polyGraft: the source code of polyGraft
+- examples: extensive use examples of polyGraft (with corresponding readme file for usage)
 
 
 ### Contact Information
