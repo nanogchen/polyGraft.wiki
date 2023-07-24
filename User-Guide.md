@@ -1,6 +1,6 @@
 ### User guide
 
-For polymer-grafted hard nanostructure, please refer to [examples](https://github.com/nanogchen/polyGraft/tree/main/examples) and the readme files in each subfolder, wherein usage examples are given. 
+For polymer-grafted hard nanostructure, please refer to [examples](https://github.com/nanogchen/polyGraft/tree/main/examples) and the readme files in each subfolder, wherein usage examples are given along with comments/descriptions of step-by-step instructions. 
 
 Currently, the examples folder has the following example:
 - [cyclic_bbps](https://github.com/nanogchen/polyGraft/tree/main/examples/cyclic_bbps): generation of cyclic bottlebrush polymers;
