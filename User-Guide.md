@@ -7,3 +7,10 @@ Currently, the examples folder has the following example:
 - [nanopore_brush](https://github.com/nanogchen/polyGraft/tree/main/examples/nanopore_brush): generation of polymer-grafted nanopore brush;
 - [nanorod_brush](https://github.com/nanogchen/polyGraft/tree/main/examples/nanorod_brush): generation of polymer-grafted nanorod brush;
 - [nanoslab_brush](https://github.com/nanogchen/polyGraft/tree/main/examples/nanoslab_brush): generation of polymer-grafted nanoslab brush.
+
+With the other examples provided:
+- example_lmp: unigraft for grafting a polymer to a hard substrate (LAMMPS format)
+- example_cg_lmp: unigraft for grafting a polymer to a hard substrate in coarse-grained scale (LAMMPS format)
+- example_bi: bi-grafts for grafting polymer to a hard substrate (GROMACS format)
+- example_bi_lmp: bi-grafts for grafting polymer to a hard substrate (LAMMPS format)
+- example_cg_bi_lmp: bigraft for grafting a polymer to a hard substrate in coarse-grained scale (LAMMPS format)
